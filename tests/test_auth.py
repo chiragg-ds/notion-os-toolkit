@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from src.auth import load_token
+from notion_os_toolkit.auth import load_token
 
 
 def test_loads_from_env_var(monkeypatch):

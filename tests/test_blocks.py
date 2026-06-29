@@ -1,6 +1,6 @@
 """Tests for block helpers — verify Notion API block shape."""
 
-from src.blocks import callout, columns, divider, h2, paragraph, toggle
+from notion_os_toolkit.blocks import callout, columns, divider, h2, paragraph, toggle
 
 
 def test_paragraph_shape():

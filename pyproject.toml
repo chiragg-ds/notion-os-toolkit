@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "notion-os-toolkit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Provider-agnostic Python library for building opinionated Notion workspaces"
 readme = "README.md"
 license = {text = "MIT"}
@@ -29,5 +29,8 @@ Homepage = "https://github.com/chiragg-ds/notion-os-toolkit"
 Issues = "https://github.com/chiragg-ds/notion-os-toolkit/issues"
 
 [tool.setuptools.packages.find]
-where = ["."]
-include = ["src*"]
+where = ["src"]
+include = ["notion_os_toolkit*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
